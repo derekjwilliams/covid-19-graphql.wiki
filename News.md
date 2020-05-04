@@ -13,6 +13,14 @@ We will be restricting access initially with an API key, send us a request in is
 
 ## Status of Data
 
-Data from Johns Hopkins, Apple Mobility, and Google is not in the repo. This data will be updated daily, but you can also run the data loaders found in the '*/process-data' folders.  The SQL scripts can be found in the '*/init' folders under 'db', 'google-mobility-db', and 'apple-mobility-data.db', these are updated when the data loaders are run, e.g. 'from google-mobility-db/process-data/' run: 'node simpleSqlCreate.js'
+Data from Johns Hopkins, Apple Mobility, and Google is now in the repo. This data will be updated daily, but you can also run the data loaders found in the '*/process-data' folders.  The SQL scripts for loading the data can be found in the '*/init' folders under 'db', 'google-mobility-db', and 'apple-mobility-data.db', these are updated when the data loaders are run, e.g. 'from google-mobility-db/process-data/' run: 'node simpleSqlCreate.js'.  See the README for examples of running psql command line to load the data.  The shape of the Google and Apple data is different for now, so if you think that the queries are different for each of those services then you would be correct.
+
+## Federation
+
+We are using Apollo Federation services, this will be available in the same time frame as the deployment to AWS.  There will be three backing services initially, Johns Hopkins Data, Google Mobility Data, Apple Mobility Data
+
+## Repo Will Be Moving
+
+This Repo will be moving to the foundobjx github repo soon.  This is to take advantage of the features available by using GitHub organizations.  I will put a note on the top of this repo's README when we make the switch.
 
 
