@@ -1,4 +1,4 @@
-#News About covid-19-graphql
+# News About covid-19-graphql
 
 ## May 8th
 
