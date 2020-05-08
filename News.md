@@ -2,7 +2,7 @@
 
 ## May 8th
 
-Database has been successfully deployed to AWS (account provided by COVID Relief Coalition), Deployment of Graphql services using Fargate on AWS is the next step.
+Database has been successfully deployed to AWS (account provided by COVID Relief Coalition), Deployment of GraphQL services using Fargate on AWS is the next step.
 
 ## COVID Relief Coalition
 
