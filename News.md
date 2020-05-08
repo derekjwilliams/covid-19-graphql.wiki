@@ -1,8 +1,12 @@
 #News About covid-19-graphql
 
+## May 8th
+
+Database has been successfully deployed to AWS (account provided by COVID Relief Coalition), Deployment of Graphql services using Fargate on AWS is the next step.
+
 ## COVID Relief Coalition
 
-
+Nice [article](https://markets.businessinsider.com/news/stocks/vocareum-joins-forces-with-gcrc-aws-nih-and-cornell-at-the-global-covid-19-relief-coalition-hackathon-2020-1029097319_ about the Coalition and Vocareum
 
 Stanford has invited us to participate in the Coalition, and is paying for hosting the service on AWS.  Our goal is to have the service live the week of May 10th.  
 
